@@ -6,7 +6,7 @@ I build reliable data pipelines on Databricks: raw files in, tested, analytics-r
 
 ## Featured projects
 
-- **[Formula 1 Data Engineering](https://github.com/Asif-shah786/formula1-databricks-data-engineering)** — Ingests and transforms Formula 1 data from Bronze to Silver using Azure Databricks, PySpark and Delta Lake; Gold, scheduling and a dashboard are planned.
+- **[Formula 1 Data Engineering](https://github.com/Asif-shah786/formula1-databricks-data-engineering)** — End-to-end Lakehouse pipeline taking raw Formula 1 data through Bronze, Silver and Gold layers on Azure Databricks with PySpark, Spark SQL and Delta Lake: incremental loads, data-quality checks, Gold tables for driver and constructor standings, and an analytics layer.
 - **[Apparel Retail Streaming Pipeline](https://github.com/Asif-shah786/apparel-databricks-de-project)** — Streaming Medallion pipeline for sales, customer, product and store data with Delta Live Tables, data-quality expectations and SCD Type 2.
 - **TrustFlow — coming soon** — NYC 311 requests through Bronze, Silver and nine Gold tables, with an Airflow DAG and Streamlit dashboard; Python, PySpark, Delta Lake, dbt and Databricks.
 - **[Online Shopping Database](https://github.com/Asif-shah786/Online-Shopping-Database)** — Loads CSV data into a relational e-commerce database and answers analytics questions using SQL Server, T-SQL and Docker.
