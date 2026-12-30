@@ -19,7 +19,3 @@ Python · SQL / T-SQL · PySpark · Spark SQL · Databricks · Delta Lake · Lak
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/syedasif007) · [Email](mailto:asif.shah9091@gmail.com) · [Website](https://asifshah.info)
-
-## Contribution snake
-
-![Snake animation of my GitHub contributions](https://raw.githubusercontent.com/Asif-shah786/Asif-shah786/output/github-snake.svg)
